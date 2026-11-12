@@ -40,3 +40,13 @@ desktop-app/node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Android and Gradle
+**/.gradle/
+**/build/
+**/local.properties
+**/.cxx/
+**/.externalNativeBuild/
+**/captures/
+*.jks
+*.keystore

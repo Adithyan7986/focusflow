@@ -37,7 +37,7 @@ export default function Register() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/api/auth/register',
+        'http://192.168.1.40:8000/api/auth/register',
         {
           method: 'POST',
           headers: {

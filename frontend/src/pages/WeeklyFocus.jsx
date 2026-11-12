@@ -8,7 +8,7 @@ import {
   Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'http://192.168.1.40:8000'
 
 function formatDuration(seconds = 0) {
   const totalMinutes = Math.floor(Math.max(0, Number(seconds) || 0) / 60)

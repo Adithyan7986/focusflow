@@ -11,7 +11,7 @@ import {
   Settings as SettingsIcon,
 } from 'lucide-react'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'http://192.168.1.40:8000'
 
 export default function Recommendations() {
   const navigate = useNavigate()

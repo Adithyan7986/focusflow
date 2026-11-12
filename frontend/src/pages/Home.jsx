@@ -11,7 +11,7 @@ import {
   XAxis, YAxis, CartesianGrid, Tooltip,
 } from 'recharts'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'http://192.168.1.40:8000'
 const SESSION_LENGTH = 25 * 60
 const DEFAULT_DAILY_GOAL = 120
 

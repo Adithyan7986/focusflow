@@ -9,7 +9,7 @@ import {
   XAxis, YAxis,
 } from 'recharts'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'http://192.168.1.40:8000'
 
 function formatDay(value) {
   const date = new Date(`${value}T00:00:00`)
